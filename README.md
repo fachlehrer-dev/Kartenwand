@@ -4,10 +4,11 @@
 
 # Kartenwand
 
-**Die digitale Pinnwand für Schule und Hochschule – auf dem eigenen Server.**
+**Selbst gehostete digitale Pinnwände für Schulen.**
 
-Spalten, Karten, Bilder, Dateien und Links sammeln, gemeinsam mit Klassen und Kollegium.<br>
-Läuft auf einfachem Webspace mit PHP und MySQL. Keine Cloud, kein Abo, keine Fremddienste.
+Spalten und Karten wie bei einem Kanban-Board – aber für den Unterricht gemacht:<br>
+Klassen per CSV, Gäste per QR-Code, läuft auf jedem PHP-Webspace.<br>
+Keine Cloud, kein Abo, keine Fremddienste.
 
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-2f6f5e)](LICENSE)
 ![PHP 8.2+](https://img.shields.io/badge/PHP-8.2%2B-777bb4)
@@ -27,6 +28,7 @@ Läuft auf einfachem Webspace mit PHP und MySQL. Keine Cloud, kein Abo, keine Fr
 - 🏫 **Für Schulen gemacht:** Anmeldung mit der Schul-E-Mail (IMAP), Microsoft 365 oder lokalen Konten. Klassen und Rollen kommen per CSV aus der Schulverwaltung.
 - 🔒 **Daten bleiben im Haus:** Alles liegt auf dem eigenen Server. Keine Tracker, keine externen Schriften, YouTube erst nach Klick.
 - 🪶 **Leichtgewichtig:** PHP und MySQL genügen – ideal für Shared Hosting wie All-Inkl. Kein Composer, kein Node.js, keine Hintergrunddienste.
+- 🧩 **Kanban, aber schulfertig:** Wo Wekan einen eigenen Server mit Node.js und MongoDB braucht und Kanboard auf Projektteams zielt, bleibt Kartenwand einfach: Spalten, Karten, fertig – auch für Schülerinnen und Schüler ohne Erklärung.
 - 🛠️ **Gut wartbar:** einfache Struktur ohne Framework, ausführlich kommentiert, auf Deutsch.
 
 ## Funktionen
