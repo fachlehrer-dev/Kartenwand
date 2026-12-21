@@ -1,0 +1,3 @@
+# Falls die Domain versehentlich auf den Projektordner statt auf /public zeigt:
+RewriteEngine On
+RewriteRule ^(?!public/)(.*)$ public/$1 [L]

@@ -1,0 +1,30 @@
+# ── Zugangsdaten und Laufzeitdaten: gehören NIE ins Repository ──
+config/config.php
+storage/setup-code.txt
+storage/uploads/*
+storage/previews/*
+storage/sessions/*
+storage/import/*
+storage/tmp/*
+storage/*.sqlite*
+!storage/**/.gitkeep
+
+# ── Abhängigkeiten und Pakete ──
+node_modules/
+vendor/
+*.zip
+*.tar.gz
+
+# ── Protokolle und Sicherungen ──
+*.log
+*.sql.gz
+*.bak
+*~
+
+# ── Editoren und Betriebssysteme ──
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

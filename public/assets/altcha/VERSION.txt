@@ -1,0 +1,2 @@
+altcha@3.9.0 (MIT) – https://github.com/altcha-org/altcha
+enthält Teile der Svelte-Laufzeit (MIT) – Lizenztexte: THIRD_PARTY_LICENSES.md

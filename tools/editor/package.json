@@ -1,0 +1,14 @@
+{
+  "name": "kartenwand-editor",
+  "private": true,
+  "description": "Baut public/assets/editor.js (Tiptap-Minieditor). Nur nötig, wenn der Editor geändert wird: npm install && npm run build",
+  "scripts": {
+    "build": "esbuild editor.src.js --bundle --minify --format=esm --target=es2020 --legal-comments=eof \"--banner:js=/*! Kartenwand-Editor: enthält Tiptap, ProseMirror, linkifyjs u. a. (MIT). Lizenzen: THIRD_PARTY_LICENSES.md */\" --outfile=../../public/assets/editor.js"
+  },
+  "devDependencies": {
+    "@tiptap/core": "^3",
+    "@tiptap/starter-kit": "^3",
+    "@tiptap/extension-placeholder": "^3",
+    "esbuild": "^0.25"
+  }
+}
