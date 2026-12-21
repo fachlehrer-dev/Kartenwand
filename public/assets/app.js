@@ -427,7 +427,6 @@
         el('dt', {}, 'Weitere Informationen'), el('dd', {}, link(a.website))),
       el('hr'),
       el('p', {}, 'Entwickelt von ' + a.author),
-      el('p', {}, 'Herausgegeben von ' + a.publisher),
       el('p', {}, 'Kontakt: ', link('mailto:' + a.contact, a.contact)),
       S.me.legal.length > 0 && el('p', { class: 'about-legal' },
         S.me.legal.map((l, i) => [i ? ' · ' : '', link(l.url, l.label)]))),

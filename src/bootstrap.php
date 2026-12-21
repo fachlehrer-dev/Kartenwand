@@ -12,7 +12,6 @@ const APP_ABOUT = [
     'download' => 'https://github.com/fachlehrer-dev/Kartenwand',
     'website' => 'https://fachlehrer.dev/Kartenwand',
     'author' => 'Fred Maier',
-    'publisher' => 'IFL Bayreuth',
     'contact' => 'fred@fachlehrer.dev',
 ];
 
@@ -124,7 +123,7 @@ function about_html(): string
         . '<p>Dieses Projekt wurde unter der ' . e($a['license']) . '-Lizenz auf GitHub veröffentlicht.</p>'
         . '<dl><dt>Download</dt><dd>' . $link($a['download']) . '</dd>'
         . '<dt>Weitere Informationen</dt><dd>' . $link($a['website']) . '</dd></dl>'
-        . '<hr><p>Entwickelt von ' . e($a['author']) . '</p><p>Herausgegeben von ' . e($a['publisher']) . '</p>'
+        . '<hr><p>Entwickelt von ' . e($a['author']) . '</p>'
         . '<p>Kontakt: ' . $link('mailto:' . $a['contact'], $a['contact']) . '</p></div>';
 }
 

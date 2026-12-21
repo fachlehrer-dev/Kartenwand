@@ -121,5 +121,5 @@ Sicherheitslücken bitte **nicht** öffentlich, sondern per E-Mail an fred@fachl
 Kartenwand steht unter der **[MIT-Lizenz](LICENSE)**.<br>
 Mitgelieferte fremde Bestandteile (Tiptap/ProseMirror, ALTCHA mit Teilen von Svelte) stehen ebenfalls unter MIT – siehe [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
-Entwickelt von **Fred Maier** · Herausgegeben vom **IFL Bayreuth**<br>
+Entwickelt von **Fred Maier**<br>
 Kontakt: [fred@fachlehrer.dev](mailto:fred@fachlehrer.dev) · [fachlehrer.dev/Kartenwand](https://fachlehrer.dev/Kartenwand)
